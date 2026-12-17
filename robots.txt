@@ -1,34 +1,21 @@
-# ============================================================
-#  PRE-LAUNCH — the site is NOT public yet.
-#  This blocks ALL search engines and AI crawlers for now.
-#
-#  >>> AT LAUNCH: replace the two lines under "User-agent: *"
-#      ( Disallow: / )  with  ( Allow: / )  to open the site up.
-#      Also delete the <meta name="robots" content="noindex,nofollow">
-#      line from every .html page (search for "PRE-LAUNCH").
-# ============================================================
-
+# Kru Pae Power Branding - LIVE
 User-agent: *
-Disallow: /
+Allow: /
 
-# --- At launch, use this block instead (delete the one above) ---
-# User-agent: *
-# Allow: /
-#
-# # AI assistants — explicitly welcome once live
-# User-agent: GPTBot
-# Allow: /
-# User-agent: OAI-SearchBot
-# Allow: /
-# User-agent: ChatGPT-User
-# Allow: /
-# User-agent: ClaudeBot
-# Allow: /
-# User-agent: Claude-Web
-# Allow: /
-# User-agent: PerplexityBot
-# Allow: /
-# User-agent: Google-Extended
-# Allow: /
+# AI assistants - explicitly welcome
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
 
 Sitemap: https://krupaepowerbranding.com/sitemap.xml
